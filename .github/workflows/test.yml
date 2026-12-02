@@ -67,7 +67,6 @@ jobs:
           key: ubuntu-gleam-${{ matrix.otp }}-${{ hashFiles('matrix_whale/matrix_whale/manifest.toml', 'matrix_whale/matrix_whale/gleam.toml') }}
           restore-keys: |
             ubuntu-gleam-${{ matrix.otp }}-
-            ubuntu-gleam-
 
       - name: Download dependencies
         run: |
